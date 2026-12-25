@@ -20,7 +20,7 @@ export const TEAM_MEMBERS = [
         id: 'sarthak-gaira',
         name: 'Sarthak Gaira',
         role: 'Director & CTO',
-        image: '/assets/images/sarthak.jpeg',
+        image: '/assets/images/sarthak2.jpeg',
     },
 ];
 export function TeamSection() {
@@ -66,7 +66,7 @@ export function TeamSection() {
               <span className="team-corner team-corner-br" aria-hidden="true"/>
 
               <div className="team-media-wrap">
-                <img src={member.image} alt={`${member.name}, ${member.role}`} loading="lazy" decoding="async" className={`team-photo team-photo-${member.id}`}/>
+                <img src={member.image} alt={`${member.name}, ${member.role}`} loading="lazy" decoding="async" className="team-photo"/>
               </div>
 
               <div className="team-card-body">

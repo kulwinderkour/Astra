@@ -21,7 +21,7 @@ Until a file is supplied, its slot renders a neutral ASTRA-branded panel
 | `logo1.png` | Header, footer, favicon, schema.org | 1024×828 |
 | `hero-poster.jpg` | Hero poster + `og:image` | 1920×1080 |
 | `drone1.webp` … `drone4.webp` | Advanced Aerial Systems | Converted from PNG, 1.96 MB → 133 KB |
-| `sidharth.jpeg`, `anirban.jpeg`, `sarthak.jpeg` | Meet Our Team | Director portraits |
+| `sidharth.jpeg`, `anirban.jpeg`, `sarthak2.jpeg` | Meet Our Team | Director portraits |
 | `fleet/fleet-*.webp` (×8) | Mission Ready grid | Supplied 2026-09-30, 16.6 MB PNG → 1.56 MB WebP |
 | `segments/segments-hangar.webp` | Segments stage plate | 1554×1012, 2.1 MB → 204 KB |
 | `../videos/hero-landing.mp4` | Hero film | 1.3 MB, desktop + full-motion only |

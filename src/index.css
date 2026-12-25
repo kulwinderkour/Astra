@@ -4414,17 +4414,6 @@
   object-position: center 24%;
 }
 
-.team-photo-sarthak-gaira {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  width: 125%;
-  height: 80%;
-  max-width: none;
-  object-position: center;
-  transform: translate(-50%, -50%) rotate(-90deg);
-}
-
 .team-card-body {
   display: flex;
   flex-direction: column;
