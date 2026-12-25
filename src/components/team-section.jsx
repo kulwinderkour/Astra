@@ -8,16 +8,19 @@ export const TEAM_MEMBERS = [
         id: 'siddharth-kushwaha',
         name: 'Siddharth Kushwaha',
         role: 'Director & CEO',
+        image: '/assets/images/sidharth.jpeg',
     },
     {
         id: 'anirban-sarkar',
         name: 'Anirban Sarkar',
         role: 'Director & COO',
+        image: '/assets/images/anirban.jpeg',
     },
     {
         id: 'sarthak-gaira',
         name: 'Sarthak Gaira',
         role: 'Director & CTO',
+        image: '/assets/images/sarthak.jpeg',
     },
 ];
 export function TeamSection() {
@@ -61,6 +64,10 @@ export function TeamSection() {
             }} data-testid={`card-team-${member.id}`}>
               <span className="team-corner team-corner-tl" aria-hidden="true"/>
               <span className="team-corner team-corner-br" aria-hidden="true"/>
+
+              <div className="team-media-wrap">
+                <img src={member.image} alt={`${member.name}, ${member.role}`} loading="lazy" decoding="async" className={`team-photo team-photo-${member.id}`}/>
+              </div>
 
               <div className="team-card-body">
                 <h3 className="team-name">{member.name}</h3>

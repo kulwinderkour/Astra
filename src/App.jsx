@@ -224,7 +224,7 @@ function Interceptor() {
     return (<section className="interceptor" id="interceptor" aria-labelledby="interceptor-title">
       <div className="interceptor-image">
         <video ref={videoRef} className="interceptor-video" autoPlay muted loop playsInline preload="metadata" poster="/assets/images/Drones/final drone6.jpeg" aria-label="ASTRA Interceptor drone flight demonstration">
-          <source src="/assets/videos/WhatsApp%20Video%202026-12-25%20at%2010.10.38%20PM.mp4" type="video/mp4"/>
+          <source src="/assets/videos/newinterceptor.mp4" type="video/mp4"/>
           <source src="/assets/videos/interceptor.mp4" type="video/mp4"/>
         </video>
 
