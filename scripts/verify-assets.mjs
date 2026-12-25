@@ -1,5 +1,5 @@
 /**
- * Verifies every image the application references against public/assets/images.
+ * Verifies referenced images and videos against their public/assets directories.
  *
  * Fails (exit 1) on a reference whose file is missing, empty, or whose
  * extension/case does not match what is on disk. Run with --strict in CI once
@@ -19,7 +19,7 @@ function sourceFiles(dir) {
   return readdirSync(dir, { withFileTypes: true }).flatMap((entry) => {
     const full = join(dir, entry.name);
     if (entry.isDirectory()) return sourceFiles(full);
-    return /\.(tsx?|css|html)$/.test(entry.name) ? [full] : [];
+    return /\.(jsx?|tsx?|css|html)$/.test(entry.name) ? [full] : [];
   });
 }
 
@@ -28,9 +28,9 @@ const referenced = new Map();
 
 for (const file of files) {
   const text = readFileSync(file, 'utf8');
-  // Direct paths: /assets/images/foo.jpg
-  for (const m of text.matchAll(/\/assets\/(images|videos)\/([\w./-]+\.\w+)/g)) {
-    referenced.set(`${m[1]}/${m[2]}`, file);
+  // Direct paths: /assets/images/foo.jpg or /assets/videos/foo%20bar.mp4
+  for (const m of text.matchAll(/\/assets\/(images|videos)\/([\w./%-]+\.\w+)/g)) {
+    referenced.set(`${m[1]}/${decodeURIComponent(m[2])}`, file);
   }
   // Manifest entries: key: 'foo.jpg'
   for (const m of text.matchAll(/^\s*\w+:\s*'((?!\/)[\w.-]+(?:\/[\w.-]+)*\.(?:jpg|jpeg|png|webp|avif))',?$/gm)) {

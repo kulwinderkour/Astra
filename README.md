@@ -16,11 +16,18 @@ npm run build
 npm run serve
 ```
 
-The project has local defaults (`5173` and `/`) and does not require environment variables. To override them in a hosted environment, use for example:
+The project has local defaults (`5173` and `/`) and does not require environment variables (settings supplied to the app by the machine or hosting service). To override them in a hosted environment, use for example:
 
 ```bash
 PORT=5173 BASE_PATH=/ npm run build
 ```
+
+## Technical terms
+
+- **Frontend**: the part of the website visitors see and use in their browser.
+- **Build / production bundle**: the optimized website files prepared for publishing; `npm run build` recreates them in `dist/`.
+- **Anchor**: a link that takes visitors to another section of the same page.
+- **Reduced motion**: a device accessibility preference asking websites to limit animation.
 
 ## Asset map
 
